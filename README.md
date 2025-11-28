@@ -16,9 +16,6 @@ A full-stack web application designed for managing student outreach login and au
 * API Documentation
 * Authentication Flow
 * Database Schema
-* Screenshots
-* Contributing
-* License
 
 ---
 
@@ -286,21 +283,6 @@ DELETE /api/placement/remove-organisation/{id}
 ### **❌ Google OAuth Not Working**
 
 → Check Redirect URI matches Google Cloud Console
-
----
-
-## 🤝 Contributing
-
-1. Fork the repo
-2. Create your feature branch
-3. Commit your changes
-4. Push and submit a PR
-
----
-
-## 📄 License
-
-MIT License — Free to use and modify.
 
 ---
 
